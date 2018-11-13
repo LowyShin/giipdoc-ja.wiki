@@ -61,9 +61,11 @@ MSA構造で作られているのでOpenstackなりKubernetesなりNode.js、Boo
 
 https://www.slideshare.net/LowyShin/giip-engine-open-source-revolution
 
-## MarketPlace（http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp）
+## MarketPlace
 様々なシステム運用のコツをスクリプトにするとそのまま販売できます。例えば簡単なバックアップスクリプトが1回1円だとしたら1日1回バックアップしても1ヶ月約30円になります。なので勝手に使った方がもっと楽になるのです。そしてMongoDB・Hadoopなどのインストールが複雑なツールのインストールもマーケットプレースからインストールしちゃえば楽にできちゃいます。知識として持っていた方がいいのと要らないので安く頼むことさえきちんと管理できればマーケットプレースは無限の時間節約になれます。
 今まではエンジニアの知識は作業しない限りお金になりませんでしたが、これからはどんどんあげるだけで収入ができる環境になれました！
+
+http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp
 
 # giipは誰が使うべき？
 
