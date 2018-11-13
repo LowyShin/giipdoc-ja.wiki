@@ -49,6 +49,7 @@ giipのRPAのフロントはAutohotkeyまたはSelenium、Jmeterを利用して�
 giipはただこのジョブをQueueに乗せていつどの条件でどのクライアントがやっちゃえばいいかを判断して命令を下すのです。
 
 ![alt text][giip-concept-AISE]
+
 [giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE02.png "giip-
 
 ## CQE(Command Queue Engine)
