@@ -71,6 +71,10 @@ https://www.slideshare.net/LowyShin/giip-engine-open-source-revolution
 
 http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp
 
+## MLE(Machine Learning Engine)
+まだ機械学習機能はCQEとMQEを混ぜて使ってますが、GPUリソースの提供者とのシェアを考えてMarketplaceにアップしようとしています。勿論MSA構造でできるように十分時間をかけて設計をし直していますが、今にも生命保険会社などのMLを情報漏れなくできるようにやっています。
+MLFunctionをスクリプトに作成するチームとGPUを提供するリソース提供者、そしてデータを持っている顧客が結ぶことができるのがgiip
+
 # giipは誰が使うべき？
 
 AWS（Amazon Web Service）を利用している顧客がいます。giip Agentを入れて顧客はAWSのVMと自社のBaremetal（物理サーバー、Local IP）を一画面で管理していました。急にCSの連絡がきて「間違えてAWS VMのiptableに自分のIPを入れずに適用してしまいました。」と。この場合AWSのCSには新しくVMを作成するしかないと言います。OS自体が全てのSSH接続をブロックしているからです。giipで遠隔コマンドでservice iptables stop (CentOS7では systemctl stop firewalld)を流しました。そうしたら接続できるようになりました。
