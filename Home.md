@@ -73,7 +73,7 @@ http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp
 
 ## MLE(Machine Learning Engine)
 まだ機械学習機能はCQEとMQEを混ぜて使ってますが、GPUリソースの提供者とのシェアを考えてMarketplaceにアップしようとしています。勿論MSA構造でできるように十分時間をかけて設計をし直していますが、今にも生命保険会社などのMLを情報漏れなくできるようにやっています。
-MLFunctionをスクリプトに作成するチームとGPUを提供するリソース提供者、そしてデータを持っている顧客が結ぶことができるのがgiip
+MLFunctionをスクリプトに作成するチームとGPUを提供するリソース提供者、そしてデータを持っている顧客が結ぶことができるのがgiipなのです。この経験を活かしてもっと多いData　Scientists（データサイエンティスツ、データ科学者）とGPUファームの連携、そしてデータを持っている顧客を結び付けることを図っています。
 
 # giipは誰が使うべき？
 
