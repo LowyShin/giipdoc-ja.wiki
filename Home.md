@@ -101,6 +101,6 @@ AjaxとjqueryでJSONコントロールさえできれば自分のパソコンに
 
 ご意見はいつでも
 
-contact@littleworld.net
+[お問い合わせ](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
 までに！
