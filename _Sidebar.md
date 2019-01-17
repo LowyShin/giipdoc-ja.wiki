@@ -4,7 +4,7 @@
 
 [クイックスタート](https://github.com/LowyShin/giip-ja/wiki/QuickStart)
 
-[スクリプトサンプル](https://github.com/LowyShin/giip/tree/gh-pages/giipscripts)
+[スクリプトサンプル(en)](https://github.com/LowyShin/giip/tree/gh-pages/giipscripts)
 
 [[KVS]]
 
