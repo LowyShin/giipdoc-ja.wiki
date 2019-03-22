@@ -8,7 +8,7 @@ giipを活用したスクリプトの共有などにお使い頂ければと思�
 
 英語版 : https://github.com/LowyShin/giip (giip関連scriptもあります！）
 
-文書（Wiki） : https://github.com/LowyShin/giip-ja/wiki
+文書（Wiki） : https://github.com/LowyShin/giipdoc-ja/wiki
 
 # 概要
 
