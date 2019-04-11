@@ -1,5 +1,5 @@
 * [[インフラ]]
-* [KVS](KVS(Key-Value-Store))
+* [[KVS(Key-Value-Store)]]
 * [[自動化]]
 * [[マーケットプレイス]]
 * [[環境設定]]
