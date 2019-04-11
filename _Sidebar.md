@@ -5,5 +5,5 @@
 * [[マーケットプレイス]]
 * [[環境設定]]
 * [[ヘルプ]]
-* [OldVersion]
+* [[OldVersion]]
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
