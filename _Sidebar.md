@@ -4,4 +4,4 @@
 * [[マーケットプレイス]]
 * [[環境設定]]
 * [[ヘルプ]]
-* [[oldVersion(OldVersion)]]
+* [[OldVersion)]]
