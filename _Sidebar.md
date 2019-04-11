@@ -6,4 +6,4 @@
 * [[環境設定]]
 * [[ヘルプ]]
 * [prprprpr](OldVersion)
-[他サービス]（http://giipweb.littleworld.net/view/SMAHTML/index.asp）
+[他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
