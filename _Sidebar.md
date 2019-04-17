@@ -7,7 +7,7 @@
  * user
   * Documentation
    * Quick Start
-    * API Documentation
+    ** API Documentation
       * Sample Scripts
         * Contact Us
           * Pricing
