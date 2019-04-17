@@ -4,16 +4,14 @@
 * [[自動化]]
 * [[マーケットプレイス]]
 * [[環境設定]]
-  * user
-   * Documentation
-    * Quick Start
-     * API Documentation
-
-       * Sample Scripts
-
-         * Contact Us
-        * Pricing
-         * Links
+ * user
+  * Documentation
+   * Quick Start
+    * API Documentation
+      * Sample Scripts
+        * Contact Us
+          * Pricing
+            * Links
 * [[ヘルプ]]
 * [[OldVersion]]
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
