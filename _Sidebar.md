@@ -8,7 +8,8 @@
    * Documentation
     * Quick Start
      * API Documentation
-      *  Sample Scripts
+
+      * Sample Scripts
        * Contact Us
         * Pricing
          * Links
