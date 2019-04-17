@@ -6,6 +6,7 @@
 * [[環境設定]]
   * user
    * Documentation
+    *Quick Start
 * [[ヘルプ]]
 * [[OldVersion]]
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
