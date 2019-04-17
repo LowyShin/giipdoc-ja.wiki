@@ -5,9 +5,8 @@
 * [[マーケットプレイス]]
 * [[環境設定]]
  * user
-  * Documentation
-   * Quick Start
-    * API-Documentation
 * [[ヘルプ]]
-* [[OldVersion]]
+ * Documentation
+  * Quick Start
+   * API-Documentation
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
