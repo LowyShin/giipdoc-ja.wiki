@@ -1,6 +1,8 @@
 * [[インフラ]]
 * [Infra](https://github.com/LowyShin/giipdoc-ja/wiki/インフラ)
+  * Logical Servers
 * [[KVS(Key-Value-Store)]]
+  * All Factors
 * [[自動化]]
   * Script Repository
   * Bought Script
