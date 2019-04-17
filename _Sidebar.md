@@ -4,9 +4,9 @@
 * [[自動化]]
 * [[マーケットプレイス]]
 * [[環境設定]]
- * user
+  * user
 * [[ヘルプ]]
- * Documentation
+  * Documentation
   * Quick Start
-   * API-Documentation
+  * API-Documentation
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
