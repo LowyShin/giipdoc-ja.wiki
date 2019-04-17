@@ -4,6 +4,7 @@
 * [[自動化]]
 * [[マーケットプレイス]]
 * [[環境設定]]
+  * user
 * [[ヘルプ]]
 * [[OldVersion]]
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
