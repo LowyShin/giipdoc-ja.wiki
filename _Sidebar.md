@@ -2,7 +2,11 @@
 * [Infra](https://github.com/LowyShin/giipdoc-ja/wiki/インフラ)
 * [[KVS(Key-Value-Store)]]
 * [[自動化]]
+  * Script Repository
+  * Bought Script
+  * Queued Script
 * [[マーケットプレイス]]
+  * Script Market
 * [[環境設定]]
   * Customers
   * Services
