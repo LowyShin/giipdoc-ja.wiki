@@ -7,7 +7,7 @@
  * user
   * Documentation
    * Quick Start
-    * API Documentation
+    * APIDocumentation
 * [[ヘルプ]]
 * [[OldVersion]]
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
