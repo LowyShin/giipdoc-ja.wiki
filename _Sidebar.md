@@ -4,7 +4,10 @@
 * [[自動化]]
 * [[マーケットプレイス]]
 * [[環境設定]]
-  * user
+  * Customers
+  * Services
+  * Users
+  * Infra. Provider
 * [[ヘルプ]]
   * Documentation
   * Quick Start
