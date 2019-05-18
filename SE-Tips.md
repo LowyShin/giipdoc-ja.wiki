@@ -6,3 +6,11 @@
 
 * Crontabの使い方
   * https://qiita.com/amachan/items/53553de87be26a98ab8f
+
+
+## Windows
+
+### IIS
+
+* woff ファイルが404エラーになった場合の対応
+  * http://cream-worker.blog.jp/archives/1055064409.html
