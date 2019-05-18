@@ -1,3 +1,4 @@
+* [Wiki Home](Home)
 * [[インフラ]]
   * Logical Servers
 * [[KVS(Key-Value-Store)]]
