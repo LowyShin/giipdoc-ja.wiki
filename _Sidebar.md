@@ -20,5 +20,6 @@
   * Sample Scripts
   * Contact Us
   * Pricing
+  * [[SE Tips]]
   * [[Links]]
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
