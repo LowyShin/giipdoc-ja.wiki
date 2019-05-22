@@ -15,7 +15,7 @@
   * Users
   * Infra. Provider
 * [[ヘルプ]]
-  * [用語集](頻繁に使われる用語集)
+  * [用語集](AI)
   * Documentation
   * Quick Start
   * API-Documentation
