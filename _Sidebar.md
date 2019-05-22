@@ -15,9 +15,6 @@
   * Users
   * Infra. Provider
 * [[AI用語集]]
-  *こｆｄｊｐｊ
-  *ｆｄじょじょ；
-  *ｊｆぢぽｊ
 
 * [[ヘルプ]]
   * Documentation
