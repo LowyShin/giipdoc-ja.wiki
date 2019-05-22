@@ -14,6 +14,11 @@
   * Services
   * Users
   * Infra. Provider
+* [[AI用語集]]
+  *
+  *
+  *
+
 * [[ヘルプ]]
   * Documentation
   * Quick Start
