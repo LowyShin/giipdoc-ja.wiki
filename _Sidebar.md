@@ -23,5 +23,5 @@
   * Pricing
   * [[SE Tips]]
   * [[Links]]
-  * [[testlink]]
+  * [リンクテスト](LinkTest)
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
