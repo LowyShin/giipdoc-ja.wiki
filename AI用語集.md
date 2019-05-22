@@ -1,29 +1,26 @@
 #  ML(機械学習)
+[意味]
 
+#  DL(深層学習)
 
+#  RPA（Robotics Process Automation)
 
-ML機械学習
+#  Server(サーバー)
 
-DL(深層学習)
+#  Big data(ビックデータ)
 
-RPA
+#  OS(オペレーションシステム)
 
-Server
+#  customer(カスタマー)
 
-Big data
+#  Solution(ソルーション)
 
-OS/OSS
+#  engine(エンジン)
 
-CS
+#  license(ライセンス)
 
-Solution
+#  markdown(マークダウン)
 
-engine
+#  Recommend(レコメンド)
 
-license
-
-markdown
-
-Recommend
-
-platform
+#  platform(プラットフォーム)
