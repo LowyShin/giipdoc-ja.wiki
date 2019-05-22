@@ -21,6 +21,6 @@
   * Sample Scripts
   * Contact Us
   * Pricing
-  * [サーバ運用のコツ](SE Tips)
+  * [サーバ運用のコツ](SE-Tips)
   * [リンク](Links)
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
