@@ -2,6 +2,11 @@
 
 ## Linux
 
+### Installer package
+
+* OS別インストーラーパッケージ紹介
+  * http://sig9.hatenablog.com/entry/2015/06/21/081407
+
 ### Cron
 
 * Crontabの使い方
