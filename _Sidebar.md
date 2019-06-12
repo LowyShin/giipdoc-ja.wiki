@@ -1,6 +1,6 @@
 * [Wiki Home](Home)
 * [[インフラ]]
-  * Logical Servers
+  * 論理サーバー
 * [[KVS(Key-Value-Store)]]
   * All Factors
 * [[自動化]]
