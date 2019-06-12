@@ -2,26 +2,26 @@
 * [[インフラ]]
   * 論理サーバー
 * [[KVS(Key-Value-Store)]]
-  * All Factors
+  * キー因子（Factor）
 * [[自動化]]
-  * Script Repository
-  * Bought Script
-  * Queued Script
+  * スクリプト
+  * 購入したスクリプト
+  * 実行中のスクリプト
 * [[マーケットプレイス]]
-  * Script Market
+  * スクリプトマーケット
 * [[環境設定]]
-  * Customers
-  * Services
-  * Users
-  * Infra. Provider
+  * カスタマー
+  * サービス
+  * ユーザー
+  * インフラ事業者
 * [[ヘルプ]]
   * [用語集](AI)
-  * Documentation
-  * Quick Start
-  * API-Documentation
-  * Sample Scripts
-  * Contact Us
-  * Pricing
+  * 文書
+  * クイックスタート
+  * API文書
+  * サンプルスクリプト
+  * お問い合わせ
+  * 価格
   * [サーバ運用のコツ](SE-Tips)
   * [リンク](Links)
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
