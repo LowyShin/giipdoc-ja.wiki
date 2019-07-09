@@ -23,3 +23,10 @@
 * WScript
   * File control(save, open, utf8...) fso.filesystemobjects
     * http://wsh.style-mods.net/tips/wshtips_2-15.htm
+
+### UiPath(RPA)
+
+* UiPathはMicrosoft Windows Workflow Foundationのパクリ！
+  * https://docs.microsoft.com/ja-jp/dotnet/framework/windows-workflow-foundation/state-machine-workflows
+* State Machine整理
+  * https://qiita.com/UmegayaRollcake/items/7056043afe9348994d11
