@@ -30,3 +30,9 @@
   * https://docs.microsoft.com/ja-jp/dotnet/framework/windows-workflow-foundation/state-machine-workflows
 * State Machine整理
   * https://qiita.com/UmegayaRollcake/items/7056043afe9348994d11
+
+## Other languages
+
+* English
+  * Automation Tips : https://github.com/LowyShin/giip/wiki/Automation-Tips
+  * Ref. Links : https://github.com/LowyShin/giip/wiki/Ref-Links
