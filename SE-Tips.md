@@ -11,7 +11,8 @@
 
 * Crontabの使い方
   * https://qiita.com/amachan/items/53553de87be26a98ab8f
-
+* 全てのユーザーのCrontab内容を確認
+  * `for user in $(cut -f1 -d: /etc/passwd); do echo $user; crontab -u $user -l; done`
 
 ## Windows
 
