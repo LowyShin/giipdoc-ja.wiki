@@ -14,6 +14,11 @@
 * 全てのユーザーのCrontab内容を確認
   * `for user in $(cut -f1 -d: /etc/passwd); do echo $user; crontab -u $user -l; done`
 
+### iptables
+
+* iptablesの色々
+  * https://oxynotes.com/?p=6361
+
 ## Windows
 
 ### IIS
