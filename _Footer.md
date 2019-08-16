@@ -22,3 +22,12 @@ Other Languages
 
 
 * [Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
+
+----
+
+## RPA Works
+
+* UiPath Study (Ko)
+  * https://github.com/LowyShin/lwrpa-uip-study/wiki
+* UiPath Study (Ja)
+  * https://github.com/LowyShin/lwrpa-uipathstudy/wiki
