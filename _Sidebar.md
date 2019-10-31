@@ -1,4 +1,5 @@
-* [Wiki Home](Home)
+## [Wiki Home](Home)
+
 * [[インフラ]]
   * 論理サーバー
 * [[KVS(Key-Value-Store)]]
