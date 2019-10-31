@@ -24,4 +24,13 @@
   * 価格
   * [サーバ運用のコツ](SE-Tips)
   * [リンク](Links)
+
+## [Home](https://github.com/LowyShin/KnowledgeBase/wiki)
+
+* [git](https://github.com/LowyShin/KnowledgeBase/wiki/git)
+* [Apache-Drill](https://github.com/LowyShin/KnowledgeBase/wiki/Apache-Drill)
+* [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
+* [ORACLE](https://github.com/LowyShin/KnowledgeBase/wiki/ORACLE)
+* [SQL Server](https://github.com/LowyShin/KnowledgeBase/wiki/SQL-Server)
+
 * [他サービス](http://giipweb.littleworld.net/view/SMAHTML/index.asp)
