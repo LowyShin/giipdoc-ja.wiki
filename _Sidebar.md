@@ -25,8 +25,7 @@
   * [サーバ運用のコツ](SE-Tips)
   * [リンク](Links)
 
-## [Home](https://github.com/LowyShin/KnowledgeBase/wiki)
-
+## [KnowledgeBase](https://github.com/LowyShin/KnowledgeBase/wiki)
 * [git](https://github.com/LowyShin/KnowledgeBase/wiki/git)
 * [Apache-Drill](https://github.com/LowyShin/KnowledgeBase/wiki/Apache-Drill)
 * [Python](https://github.com/LowyShin/KnowledgeBase/wiki/Python)
