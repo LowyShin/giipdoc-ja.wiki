@@ -3,7 +3,7 @@ JSONの基本になるデータ記録方式の一つで、
 
 giipではKVSの形式で否定形データの記録ができます。
 
-** Sample
+* Sample
 
 https://github.com/LowyShin/giip/wiki/KVS
 
