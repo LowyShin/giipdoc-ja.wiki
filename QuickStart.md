@@ -6,9 +6,7 @@ CentOSを基準に作成したので他のOSの場合は各自調整を行って
  
 ![quickstart-01login](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-2018-quickstart-01login.png)
 
-* ログインができたらDashboardが表示されます。「環境設定　＞　カスタマー」をクリックするかDashboard下の「Customers」をクリックします。
-
-![quickstart-02customer](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-2018-quickstart-02customer.png) 
+* ログインができたらDashboardが表示されます。「環境設定　＞　カスタマー」をクリックします。
 
 * Add Customerボタンをクリックしてカスタマーを作成します。
   * 多数の顧客またはサービスを区別して管理する目的で作成された機能なので権限付与を考慮して区別して下さい。
@@ -108,6 +106,7 @@ https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/cron/giipAgentAdd.sh
 https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 
 一般的なスクリプトがほぼ全て利用可能なのでgiipを利用して多数のサーバーの自動管理をしてみてください。
-EnforceQueueAPIなどを利用することで条件に合わせて他のサーバーのスクリプトの起動も可能ですので想像通りの自動運用ができます！
 
-https://github.com/LowyShin/giip/wiki/Enforce-Queue
+### 次の作業
+
+* [API](https://github.com/LowyShin/giipdoc-ja/wiki/API)
