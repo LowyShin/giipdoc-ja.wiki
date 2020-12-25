@@ -27,7 +27,7 @@ CQEを利用するとサーバーにAPIを利用してコマンドを実行さ�
 
 KVSを利用して状態情報などの格納・管理ができます。
 * Updateはないため特定Keyの最終Valueを読み取ることで最終情報の判断ができます。
-
+* KVSにデータを入れた場合WebUIからはKVSのメニューから履歴確認ができます。
 
 * [KVSに情報登録(英語)](https://github.com/LowyShin/giip/wiki/KVS-put-API)
 * [flotjs用JSON出力(英語)](https://github.com/LowyShin/giip/wiki/KVS-flot-API)
