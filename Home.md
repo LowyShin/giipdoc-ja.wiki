@@ -4,8 +4,8 @@ giipの日本語バージョンを新しいgitに移しました！
 
 giipを活用したスクリプトの共有などにお使い頂ければ幸いです。
 
-サービスページ ： http://giipweb.littleworld.net 
-（フロントは英語ですが、ログインすると日本語対応しています。）
+サービスページ ： https://giipasp.azurewebsites.net/ 
+（フロントは英語ですが、ログインすると日本語選択できます。）
 ※フロントは誰でも自分なりに作れるのでご連絡ください
 
 英語版 : https://github.com/LowyShin/giip (giip関連scriptもあります！）
