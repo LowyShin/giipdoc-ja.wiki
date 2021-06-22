@@ -1,7 +1,11 @@
 ## [Wiki Home](Home)
 
 ### Experiences
+
 * [車検処理自動化](giip-BP2106-jp-CarMgmtLINE)
+* [DBデータ抽出自動化](giip-BP2106-jp-DBDataProcAutomation)
+* [人事システム及びERP連携](giip-BP2106-jp-ERPProcAutomation)
+* [サーバー運用自動化](giip-BP2106-jp-ServerDataGather)
 
 ### Features
 
