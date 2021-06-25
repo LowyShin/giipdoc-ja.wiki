@@ -1,4 +1,4 @@
-## giip-ja
+# giip日本語ドキュメント
 
 サービスページ ： https://giipasp.azurewebsites.net/ 
 
