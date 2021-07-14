@@ -3,7 +3,9 @@
 サービスページ ： https://giipasp.azurewebsites.net/ 
 
 giip活用スクリプトサンプル（英語） : https://github.com/LowyShin/giip
+
 文書（日本語） : https://github.com/LowyShin/giipdoc-ja/wiki
+
 文書（英語） : https://github.com/LowyShin/giip/wiki
 
 ## giipエコシステム
